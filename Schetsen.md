@@ -7,3 +7,7 @@ https://github.com/RubenErhardt/layout-in-css/blob/main/src/basic/basic-layout-1
 
 ![IMG_4847](https://github.com/RubenErhardt/layout-in-css/assets/144007147/3d1fb27e-c1d9-4413-85d3-3c3fcf607233)
 https://github.com/RubenErhardt/layout-in-css/blob/main/src/basic/basic-layout-2.html
+
+## Basic-Layout-3
+![IMG_4849](https://github.com/RubenErhardt/layout-in-css/assets/144007147/b89c47a4-7015-4b4c-8098-43f28f56cd46)
+https://github.com/RubenErhardt/layout-in-css/blob/main/src/basic/basic-layout-3.html
