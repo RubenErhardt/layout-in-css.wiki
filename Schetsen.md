@@ -1,5 +1,13 @@
 Schetsen hebben mij geholpen om de basics van grid te begrijpen. Ik vind het nog wel lastig.
 
+<details><summary>Tips for collapsed sections</summary>### You can add a header
+You can add text within a collapsed section. 
+
+You can add an image or a code block, too.
+```ruby
+   puts "Hello World"
+```</details>
+
 ## Basic-Layout-1
 
 ![IMG_4846](https://github.com/RubenErhardt/layout-in-css/assets/144007147/7b4ed563-ea3d-424b-a6c7-9f8e5ee9a489)
