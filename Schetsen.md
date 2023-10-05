@@ -24,3 +24,22 @@ https://github.com/RubenErhardt/layout-in-css/blob/main/src/basic/basic-layout-5
 ## Basic-Layout-6
 
 https://github.com/RubenErhardt/layout-in-css/blob/main/src/basic/basic-layout-6.html
+
+## Basic-Layout-7
+https://github.com/RubenErhardt/layout-in-css/blob/main/src/basic/basic-layout-7.html
+
+## Basic-Layout-8
+https://github.com/RubenErhardt/layout-in-css/blob/main/src/basic/basic-layout-8.html
+
+## Basic-Layout-9
+https://github.com/RubenErhardt/layout-in-css/blob/main/src/basic/basic-layout-9.html
+
+## Advanced-Layout-1
+https://github.com/RubenErhardt/layout-in-css/blob/main/src/advanced/advanced-layout-1.html
+
+## Advanced-Layout-2
+https://github.com/RubenErhardt/layout-in-css/blob/main/src/advanced/advanced-layout-2.html
+
+## Advanced-Layout-3
+https://github.com/RubenErhardt/layout-in-css/blob/main/src/advanced/advanced-layout-3.html
+
