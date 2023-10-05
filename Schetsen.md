@@ -1,12 +1,6 @@
 Schetsen hebben mij geholpen om de basics van grid te begrijpen. Ik vind het nog wel lastig.
 
-<details><summary>## Basic-Layout-1 You can add a header
-You can add text within a collapsed section. 
-
-You can add an image or a code block, too.
-```ruby
-   puts "Hello World"
-```</details>
+<details><summary>## Basic-Layout-1
 
 ## Basic-Layout-1
 
